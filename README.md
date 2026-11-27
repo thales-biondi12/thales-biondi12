@@ -60,22 +60,36 @@ O projeto tem como objetivo evoluir para uma aplicação cada vez mais completa,
 
 ---
 
-💻 Projeto PAW — 3º Bimestre
+### 📊 Dashboard de Vendas
 
-Projeto desenvolvido durante as aulas de Programação de Aplicações Web, aplicando conceitos de desenvolvimento web.
+Projeto de análise de dados utilizando MongoDB Aggregation Pipeline para organizar informações de vendas, calcular resultados e gerar visualizações gráficas.
 
-<a href="https://github.com/thales-biondi12/projeto-PAW-3BIM">
-  <img src="https://img.shields.io/badge/Ver%20projeto-181717?style=for-the-badge&logo=github" />
+O projeto trabalha com agrupamento de dados, soma de valores, ordenação e exportação de gráficos.
+
+**Tecnologias:** Python, MongoDB e Matplotlib.
+
+<a href="https://github.com/thales-biondi12?tab=repositories">
+  <img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rios-181717?style=for-the-badge&logo=github" />
 </a>
 
 ---
 
-🧠 Cérebro Católico
+### 🌎 GeoEvents
 
-Projeto voltado à organização de estudos e conteúdos católicos, reunindo conhecimentos relacionados à fé e à formação religiosa.
+Aplicação voltada para eventos geolocalizados, permitindo trabalhar com informações de localização e organização de eventos.
 
-<a href="https://github.com/thales-biondi12/Cerebro_Catolico">
-  <img src="https://img.shields.io/badge/Ver%20projeto-181717?style=for-the-badge&logo=github" />
+O projeto utiliza dados geográficos para armazenar e consultar eventos por coordenadas.
+
+**Tecnologias:** Python, FastAPI e MongoDB.
+
+<a href="https://github.com/thales-biondi12?tab=repositories">
+  <img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rios-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+<a href="https://github.com/thales-biondi12?tab=repositories">
+  <img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rios-181717?style=for-the-badge&logo=github" />
 </a>
 
 ---
@@ -99,7 +113,7 @@ Projeto voltado à organização de estudos e conteúdos católicos, reunindo co
   <a href="https://github.com/thales-biondi12">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://www.linkedin.com/](https://www.linkedin.com/in/thales-andrade-biondi-84354335b/">
+  <a href="https://www.linkedin.com/in/thales-andrade-biondi-84354335b/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
